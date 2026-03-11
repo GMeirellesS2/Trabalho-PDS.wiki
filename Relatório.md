@@ -1,0 +1,112 @@
+**1.Introdução:**
+
+Nosso sistema trata-se da HealthPoint Clinic, que é um Sistema de Gestão de Clínicas Médicas (SGCM) por aplicação web, que promete oferecer um serviço de alto nível na elaboração de agendamentos e prontuários médicos digitais, garantindo que a sua clínica de atendimentos médicos possa ser gerida por excelência e de forma regrada e organizada.
+
+Através da escolha do usuário como recepcionista, será possível gerir a parte logística da clínica, ao escolher gerenciar os pacientes, médicos, ou especialidades, de acordo com determinadas especialidades, assegurando uma melhoria no empenho da gestão.
+
+Já o médico, por meio da plataforma, será capaz de analisar com maior precisão as consultas, através de uma agenda que filtra as consultas pelas datas das consultas, além disso, uma aba que informa os pacientes também está disponível para o médico, a fim de facilitar o atendimento.
+
+Escolhemos esse projeto justamente para auxiliar a garantia da qualidade e execução dos serviços de atendimento médico hoje em dia por meio do uso da tecnologia, ao automatizar todo o procedimento de registar e recuperar informações essenciais para o mantenimento das operações nos consultórios, o que antes era integralmente feito por meio do uso de documentos ou arquivos físicos, impossibilitando uma abordagem sistematizada e segura.
+
+O sistema foca em três pilares funcionais:
+
+         i)Controle de Acesso: Gestão Segura de usuários com perfis distintos.
+        ii)Gestão Administrativa: Cadastro e manutenção de registros de pacientes e corpo clínico.
+       iii)Fluxo de Atendimento: Agendamento de consultas e registros básicos de prontuários médicos.
+
+Segue abaixo a logo da HealthPoint Clinic:
+<br>
+<br>
+<br>
+<img width="567" height="149" alt="image" src="https://github.com/user-attachments/assets/b94c0bb3-05fa-4661-99f4-48c0aab7c098" />
+<br>
+<br>
+<br>
+Segue abaixo algumas prints do sistema:
+
+<img width="1911" height="903" alt="image" src="https://github.com/user-attachments/assets/a39ea487-05bc-4898-bcec-2527e9ef2b76" />
+
+_Dashboard do Médico_
+<br>
+<br>
+<br>
+<img width="1919" height="892" alt="image" src="https://github.com/user-attachments/assets/9a6f7fa5-0680-4b5f-ac1c-eaca80f4f3ba" />
+_Dashboard do Recepcionista_
+<br>
+<br>
+<br>
+<img width="1916" height="909" alt="image" src="https://github.com/user-attachments/assets/2c8a1e90-88c8-4e4c-afd0-3e6df02b3ef7" />
+_Página Inicial do Projeto_
+<br>
+<br>
+<br>
+<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/a264bb7f-d9a6-4323-93ed-b80d9f7c9728" />
+_Página de Login_
+<br>
+<br>
+<br>
+**2.Requisitos:**
+
+**3.Gestão de Projeto:**
+
+A metodologia utilizada para construir o software foi o Scrum, focado em entregas de atribuições iterativas e incrementais, diretamente orientadas pelas sprints do projeto.
+
+Sobre a participação dos integrantes:
+
+Daniel Vilano Soares: 
+<br>
+Gustavo Henrique Venâncio Meirelles de Souza:
+<br>
+Heitor Teixeira de Menezes:
+<br>
+Nicolas Honorato Lima: Supervisor do Banco de Dados do Projeto / Auxiliar de Back End
+<br>
+Vitor Eduardo Gonçalves Dumon: PO
+<br>
+
+Sobre os detalhes do projeto:
+
+Total de Sprints: 4
+<br>Data de Kick-OFF: 
+<br>Cerimônias:
+<br>Gráficos Burndown: 
+
+
+Backlog Inicial:
+
+
+Backlog Final:
+
+**4.Análise e Projeto do Software:**
+
+O projeto seguirá o padrão de Arquitetura Simplificada MVT(Model-View-Template), que é o padrão arquitetural padrão do Django:
+
+         1) Model(Camada de Dados): Definição das tabelas do banco de dados, utilizando ORM do Django.
+         2) View(Camada de Lógica): Função ou classes em Python que processam as requições do usuário, buscam dados no Model e decidem qual template renderizar.
+         3) Template(Camada de Apresentação): Arquivos HTML que exibem dados ao usuário.
+
+Sobre os módulos, teremos:
+
+         1) Project Core: Núcleo principal do projeto, define todo o projeto Django.
+         2) Aplicações de Sistema: contém os elementos necessários para integrar o padrão arquitetural, além do painel administrativo.
+         3) Migrações do Banco de Dados: responsável pelo versionamento do banco de dados.
+         4) Templates: compõem a interface do usuário.
+         5) Arquivos Estáticos: integrados diretamente aos templates.
+         6) Arquivos Python: usados pelo python.
+             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
