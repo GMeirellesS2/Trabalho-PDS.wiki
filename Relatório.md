@@ -114,6 +114,8 @@ Total de Sprints: 4
 <br>Gráficos Burndown: 
 
 <img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/8a2db474-17d1-4647-8826-f8eaea19cec2" />
+<img width="1600" height="769" alt="image" src="https://github.com/user-attachments/assets/f86cb7b3-91e4-42e5-9d0e-896d0d0df4b1" />
+
 
 ---
 
