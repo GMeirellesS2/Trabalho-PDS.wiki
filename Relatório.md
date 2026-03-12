@@ -102,13 +102,13 @@ A metodologia utilizada para construir o software foi o Scrum, focado em entrega
 
 Sobre a participação dos integrantes:
 
-Daniel Vilano Soares: 
+Daniel Vilano Soares: Desenvolvedor Back-End
 <br>
-Gustavo Henrique Venâncio Meirelles de Souza:
+Gustavo Henrique Venâncio Meirelles de Souza: Desenvolvedor Back-End
 <br>
-Heitor Teixeira de Menezes:
+Heitor Teixeira de Menezes: Desenvolvedor Front-End
 <br>
-Nicolas Honorato Lima: Supervisor do Banco de Dados do Projeto / Auxiliar de Back End
+Nicolas Honorato Lima: Supervisor do Banco de Dados do Projeto / Auxiliar de Back-End
 <br>
 Vitor Eduardo Gonçalves Dumon: PO
 <br>
