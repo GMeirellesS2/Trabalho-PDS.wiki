@@ -133,8 +133,13 @@ As principais propriedades de projeto que nós auxiliaram durante o planejamento
 2)Integridade Conceitual: divisão coerente das camadas de aplicação do projeto de acordo com a arquitetura correta.<br>
 3)Coesão: nenhuma classe que empenhasse um papel diferente do habitual foi
 
+<u>Propriedades Usadas:</u>
 
+1)Abstração: uso de extensões do Django para implementação, ignorando seus detalhes secundários e focando na aplicação necessária.<br>
+2)Integridade Conceitual: divisão coerente das camadas de aplicação do projeto de acordo com a arquitetura correta.<br>
+3)Coesão: nenhuma classe que empenhasse um papel diferente do habitual foi criada, a divisão de tarefas conforme especificado.<br>
 
+<u>Princípios Usados:</u>
 
 
 
