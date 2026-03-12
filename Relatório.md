@@ -127,20 +127,19 @@ Sobre os módulos, teremos:
 5) Arquivos Estáticos: integrados diretamente aos templates.
 6) Arquivos Python: usados pelo python.
             
-As principais propriedades de projeto que nós auxiliaram durante o planejamento do projeto foram:
-
-1)Abstração: uso de extensões do Django para implementação, ignorando seus detalhes secundários e focando na aplicação necessária.<br>
-2)Integridade Conceitual: divisão coerente das camadas de aplicação do projeto de acordo com a arquitetura correta.<br>
-3)Coesão: nenhuma classe que empenhasse um papel diferente do habitual foi
-
 <u>Propriedades Usadas:</u>
 
-1)Abstração: uso de extensões do Django para implementação, ignorando seus detalhes secundários e focando na aplicação necessária.<br>
-2)Integridade Conceitual: divisão coerente das camadas de aplicação do projeto de acordo com a arquitetura correta.<br>
-3)Coesão: nenhuma classe que empenhasse um papel diferente do habitual foi criada, a divisão de tarefas conforme especificado.<br>
+* Abstração: uso de extensões do Django para implementação, ignorando seus detalhes secundários e focando na aplicação necessária.<br>
+* Integridade Conceitual: divisão coerente das camadas de aplicação do projeto de acordo com a arquitetura correta.<br>
+* Coesão: nenhuma classe que empenhasse um papel diferente do habitual foi criada, a divisão de tarefas conforme especificado.<br>
 
 <u>Princípios Usados:</u>
 
+* Princípio de Responsabilidade Única: cada classe em cada programa do projeto empenhou uma só função.
+  Exemplo: 
+<img width="802" height="367" alt="image" src="https://github.com/user-attachments/assets/cebe639d-0127-4c27-9acb-39020f8aad7f" />
+
+  
 
 
 
