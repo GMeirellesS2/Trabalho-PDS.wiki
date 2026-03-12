@@ -148,6 +148,9 @@ O projeto seguirá o padrão de Arquitetura Simplificada MVT(Model-View-Template
 2) View(Camada de Lógica): Função ou classes em Python que processam as requições do usuário, buscam dados no Model e decidem qual template renderizar.
 3) Template(Camada de Apresentação): Arquivos HTML que exibem dados ao usuário.
 
+<img width="1200" height="550" alt="image" src="https://github.com/user-attachments/assets/259500eb-a5da-44bd-b244-3c42a95e1859" />
+
+
 Sobre os módulos, teremos:
 
 1) Project Core: Núcleo principal do projeto, define todo o projeto Django.
