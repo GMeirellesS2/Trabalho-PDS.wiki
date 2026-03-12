@@ -145,6 +145,12 @@ Sobre os módulos, teremos:
   Exemplo: 
 <img width="802" height="367" alt="image" src="https://github.com/user-attachments/assets/cebe639d-0127-4c27-9acb-39020f8aad7f" />
 
+---
+
+**5.Conclusão:**
+
+Por fim, o grupo aprendeu muito sobre como funciona um trabalho orientado pelo procedimento de criação de software "Scrum", criando um contato maior com o mercado de trabalho da T.I, 
+
   
 
 
