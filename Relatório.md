@@ -45,6 +45,8 @@ _Página de Login_
 <br>
 <br>
 <br>
+---
+
 **2.Requisitos:**
 
 Abaixo seguem as histórias do projeto:
@@ -72,6 +74,7 @@ Abaixo seguem as histórias do projeto:
 <u>SPRINT 4:</u>
 
 4.1. Como médico, quero ver minha lista de pacientes do dia para organizar meu fluxo de trabalho. (Concluída)
+---
 
 **3.Gestão de Projeto:**
 
@@ -102,6 +105,8 @@ Backlog Inicial:
 
 
 Backlog Final:
+
+---
 
 **4.Análise e Projeto do Software:**
 
