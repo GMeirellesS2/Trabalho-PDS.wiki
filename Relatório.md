@@ -55,8 +55,6 @@ Abaixo seguem as histórias do projeto:
 <u>SPRINT 1:</u>
 
 
-<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/8a2db474-17d1-4647-8826-f8eaea19cec2" />
-
 <img width="1600" height="695" alt="image" src="https://github.com/user-attachments/assets/407fc606-8267-44b6-aba3-fe588f3d7ba1" />
 
 
@@ -120,11 +118,7 @@ Total de Sprints: 4
 <br>Cerimônias: Frequências de Reuniões Semanais.
 <br>Gráficos Burndown: 
 
-
-Backlog Inicial:
-
-
-Backlog Final:
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/8a2db474-17d1-4647-8826-f8eaea19cec2" />
 
 ---
 
