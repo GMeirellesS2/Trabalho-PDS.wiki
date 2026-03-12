@@ -56,6 +56,12 @@ Abaixo seguem as histórias do projeto:
 
 1.1. Como colaborador da clínica, quero fazer login no sistema para acessar funcionalidades específicas ao meu cargo. (Concluída)
 
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/8a2db474-17d1-4647-8826-f8eaea19cec2" />
+
+<img width="1600" height="695" alt="image" src="https://github.com/user-attachments/assets/407fc606-8267-44b6-aba3-fe588f3d7ba1" />
+
+
+
 <u>SPRINT 2:</u>
 
 2.1. Como administrador, quero cadastrar outros usuários (médicos/recepcionistas) para que eles acessem o sistema. (Concluída)
@@ -63,6 +69,12 @@ Abaixo seguem as histórias do projeto:
 2.2. Como recepcionista, quero cadastrar e editar dados de pacientes (nome, CPF, convênio) para manter o histórico atualizado. (Concluída)
 
 2.3. Como administrador, quero definir permissões. (Concluída)
+
+<img width="1600" height="832" alt="image" src="https://github.com/user-attachments/assets/c0688a48-34f0-4790-bc30-ab4b855846af" />
+
+
+<img width="1600" height="775" alt="image" src="https://github.com/user-attachments/assets/5a6ebc4e-d60d-4a7c-9edd-37b9078679e8" />
+
 
 <u>SPRINT 3:</u>
 
@@ -72,9 +84,23 @@ Abaixo seguem as histórias do projeto:
 
 3.3. Como administrador, quero cadastrar médicos e suas especialidades. (Concluída)
 
+<img width="1600" height="625" alt="image" src="https://github.com/user-attachments/assets/13b0e359-2f29-4e2b-b25c-20c2e5bd7b13" />
+
+
+
+<img width="1600" height="729" alt="image" src="https://github.com/user-attachments/assets/acdf962d-c0f0-4d79-bc51-60ab28972e6e" />
+
+
 <u>SPRINT 4:</u>
 
 4.1. Como médico, quero ver minha lista de pacientes do dia para organizar meu fluxo de trabalho. (Concluída)
+
+<img width="1600" height="855" alt="image" src="https://github.com/user-attachments/assets/6ba768e5-fbb1-4ea8-bf14-792a20c7cef7" />
+
+
+
+<img width="1600" height="769" alt="image" src="https://github.com/user-attachments/assets/2692d10c-2e43-44e2-85ee-b49f09a3cc9c" />
+
 
 ---
 
@@ -98,8 +124,8 @@ Vitor Eduardo Gonçalves Dumon: PO
 Sobre os detalhes do projeto:
 
 Total de Sprints: 4
-<br>Data de Kick-OFF: 
-<br>Cerimônias:
+<br>Data de Kick-OFF: 05/01/2026
+<br>Cerimônias: Frequências de Reuniões Semanais.
 <br>Gráficos Burndown: 
 
 
