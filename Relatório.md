@@ -47,6 +47,32 @@ _Página de Login_
 <br>
 **2.Requisitos:**
 
+Abaixo seguem as histórias do projeto:
+
+<u>SPRINT 1:</u>
+
+1.1. Como colaborador da clínica, quero fazer login no sistema para acessar funcionalidades específicas ao meu cargo. (Concluída)
+
+<u>SPRINT 2:</u>
+
+2.1. Como administrador, quero cadastrar outros usuários (médicos/recepcionistas) para que eles acessem o sistema. (Concluída)
+
+2.2. Como recepcionista, quero cadastrar e editar dados de pacientes (nome, CPF, convênio) para manter o histórico atualizado. (Concluída)
+
+2.3. Como administrador, quero definir permissões. (Concluída)
+
+<u>SPRINT 3:</u>
+
+3.1. Como recepcionista, quero buscar pacientes por nome ou CPF. (Concluída)
+
+3.2. Como recepcionista, quero cancelar ou remarcar uma consulta. (Concluída)
+
+3.3. Como administrador, quero cadastrar médicos e suas especialidades. (Concluída)
+
+<u>SPRINT 4:</u>
+
+4.1. Como médico, quero ver minha lista de pacientes do dia para organizar meu fluxo de trabalho. (Concluída)
+
 **3.Gestão de Projeto:**
 
 A metodologia utilizada para construir o software foi o Scrum, focado em entregas de atribuições iterativas e incrementais, diretamente orientadas pelas sprints do projeto.
