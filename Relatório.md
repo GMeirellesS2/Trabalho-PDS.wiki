@@ -107,18 +107,18 @@ Backlog Final:
 
 O projeto seguirá o padrão de Arquitetura Simplificada MVT(Model-View-Template), que é o padrão arquitetural padrão do Django:
 
-         1) Model(Camada de Dados): Definição das tabelas do banco de dados, utilizando ORM do Django.
-         2) View(Camada de Lógica): Função ou classes em Python que processam as requições do usuário, buscam dados no Model e decidem qual template renderizar.
-         3) Template(Camada de Apresentação): Arquivos HTML que exibem dados ao usuário.
+1) Model(Camada de Dados): Definição das tabelas do banco de dados, utilizando ORM do Django.
+2) View(Camada de Lógica): Função ou classes em Python que processam as requições do usuário, buscam dados no Model e decidem qual template renderizar.
+3) Template(Camada de Apresentação): Arquivos HTML que exibem dados ao usuário.
 
 Sobre os módulos, teremos:
 
-         1) Project Core: Núcleo principal do projeto, define todo o projeto Django.
-         2) Aplicações de Sistema: contém os elementos necessários para integrar o padrão arquitetural, além do painel administrativo.
-         3) Migrações do Banco de Dados: responsável pelo versionamento do banco de dados.
-         4) Templates: compõem a interface do usuário.
-         5) Arquivos Estáticos: integrados diretamente aos templates.
-         6) Arquivos Python: usados pelo python.
+1) Project Core: Núcleo principal do projeto, define todo o projeto Django.
+2) Aplicações de Sistema: contém os elementos necessários para integrar o padrão arquitetural, além do painel administrativo.
+3) Migrações do Banco de Dados: responsável pelo versionamento do banco de dados.
+4) Templates: compõem a interface do usuário.
+5) Arquivos Estáticos: integrados diretamente aos templates.
+6) Arquivos Python: usados pelo python.
              
 
 
