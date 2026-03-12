@@ -24,7 +24,7 @@ Segue abaixo a logo da HealthPoint Clinic:
 <br>
 Segue abaixo algumas prints do sistema:
 
-<img width="1911" height="903" alt="image" src="https://github.com/user-attachments/assets/a39ea487-05bc-4898-bcec-2527e9ef2b76" />
+<img width="1918" height="902" alt="image" src="https://github.com/user-attachments/assets/5086f74b-f52d-45e1-bb5b-36782db80aae" />
 
 _Dashboard do Médico_
 <br>
@@ -130,7 +130,13 @@ Sobre os módulos, teremos:
 <u>Propriedades Usadas:</u>
 
 * Abstração: uso de extensões do Django para implementação, ignorando seus detalhes secundários e focando na aplicação necessária.<br>
+  Exemplo:
+<img width="685" height="580" alt="image" src="https://github.com/user-attachments/assets/676c4f3b-be7b-420b-afe7-001b46255398" />
+
 * Integridade Conceitual: divisão coerente das camadas de aplicação do projeto de acordo com a arquitetura correta.<br>
+  Exemplo:
+<img width="153" height="199" alt="image" src="https://github.com/user-attachments/assets/2682c65f-e65d-4d19-8a2b-610b9737335a" />
+
 * Coesão: nenhuma classe que empenhasse um papel diferente do habitual foi criada, a divisão de tarefas conforme especificado.<br>
 
 <u>Princípios Usados:</u>
