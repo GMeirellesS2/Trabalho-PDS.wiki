@@ -175,7 +175,17 @@ Sobre os módulos, teremos:
 
 **5.Conclusão:**
 
-Por fim, o grupo aprendeu muito sobre como funciona um trabalho orientado pelo procedimento de criação de software "Scrum", criando um contato maior com o mercado de trabalho da T.I, 
+Por fim, o grupo aprendeu muito sobre como funciona um trabalho orientado pelo procedimento de criação de software "Scrum", criando um contato maior com o mercado de trabalho da T.I.
+
+Lições Aprendidas
+O trabalho em equipe orientado pelo Scrum proporcionou um contato profundo com as dinâmicas do mercado de TI. Aprendemos a importância do versionamento de código, da divisão justa de tarefas e, tecnicamente, consolidamos nossos conhecimentos no framework Django, segurança de rotas e manipulação de consultas (QuerySets) complexas (como o uso de Q objects para buscas inteligentes e select_related para otimização de consultas no banco de dados).
+
+Dificuldades Encontradas
+Integração com Banco de Dados Legado/Externo: A configuração do ORM do Django com o PostgreSQL no Supabase, gerenciando chaves primárias e relacionamentos (models.DO_NOTHING e managed = False), gerou desafios iniciais de erros de integridade (IntegrityError).
+
+Tratamento de Datas e Fusos Horários: Lidar com alertas de fuso horário (naive datetime vs aware datetime) e formatar a conversão entre os inputs HTML5 (datetime-local) e as queries no banco de dados exigiu bastante pesquisa e refatoração.
+
+Geração de Relatórios: A conversão de HTML para PDF exigiu a criação de layouts em CSS puro, contornando a incompatibilidade do motor xhtml2pdf com frameworks modernos como o Bootstrap. 
 
   
 
