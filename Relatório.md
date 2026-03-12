@@ -54,7 +54,6 @@ Abaixo seguem as histórias do projeto:
 
 <u>SPRINT 1:</u>
 
-1.1. Como colaborador da clínica, quero fazer login no sistema para acessar funcionalidades específicas ao meu cargo. (Concluída)
 
 <img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/8a2db474-17d1-4647-8826-f8eaea19cec2" />
 
@@ -64,11 +63,6 @@ Abaixo seguem as histórias do projeto:
 
 <u>SPRINT 2:</u>
 
-2.1. Como administrador, quero cadastrar outros usuários (médicos/recepcionistas) para que eles acessem o sistema. (Concluída)
-
-2.2. Como recepcionista, quero cadastrar e editar dados de pacientes (nome, CPF, convênio) para manter o histórico atualizado. (Concluída)
-
-2.3. Como administrador, quero definir permissões. (Concluída)
 
 <img width="1600" height="832" alt="image" src="https://github.com/user-attachments/assets/c0688a48-34f0-4790-bc30-ab4b855846af" />
 
@@ -78,11 +72,6 @@ Abaixo seguem as histórias do projeto:
 
 <u>SPRINT 3:</u>
 
-3.1. Como recepcionista, quero buscar pacientes por nome ou CPF. (Concluída)
-
-3.2. Como recepcionista, quero cancelar ou remarcar uma consulta. (Concluída)
-
-3.3. Como administrador, quero cadastrar médicos e suas especialidades. (Concluída)
 
 <img width="1600" height="625" alt="image" src="https://github.com/user-attachments/assets/13b0e359-2f29-4e2b-b25c-20c2e5bd7b13" />
 
@@ -93,7 +82,6 @@ Abaixo seguem as histórias do projeto:
 
 <u>SPRINT 4:</u>
 
-4.1. Como médico, quero ver minha lista de pacientes do dia para organizar meu fluxo de trabalho. (Concluída)
 
 <img width="1600" height="855" alt="image" src="https://github.com/user-attachments/assets/6ba768e5-fbb1-4ea8-bf14-792a20c7cef7" />
 
