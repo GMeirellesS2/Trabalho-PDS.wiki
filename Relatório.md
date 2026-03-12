@@ -65,8 +65,6 @@ Abaixo seguem as histórias do projeto:
 <img width="1600" height="832" alt="image" src="https://github.com/user-attachments/assets/c0688a48-34f0-4790-bc30-ab4b855846af" />
 
 
-<img width="1600" height="775" alt="image" src="https://github.com/user-attachments/assets/5a6ebc4e-d60d-4a7c-9edd-37b9078679e8" />
-
 
 <u>SPRINT 3:</u>
 
@@ -75,7 +73,6 @@ Abaixo seguem as histórias do projeto:
 
 
 
-<img width="1600" height="729" alt="image" src="https://github.com/user-attachments/assets/acdf962d-c0f0-4d79-bc51-60ab28972e6e" />
 
 
 <u>SPRINT 4:</u>
@@ -84,8 +81,6 @@ Abaixo seguem as histórias do projeto:
 <img width="1600" height="855" alt="image" src="https://github.com/user-attachments/assets/6ba768e5-fbb1-4ea8-bf14-792a20c7cef7" />
 
 
-
-<img width="1600" height="769" alt="image" src="https://github.com/user-attachments/assets/2692d10c-2e43-44e2-85ee-b49f09a3cc9c" />
 
 <br>
 Requisitos não funcionais
