@@ -102,6 +102,10 @@ Abaixo seguem as histórias do projeto:
 <img width="1600" height="769" alt="image" src="https://github.com/user-attachments/assets/2692d10c-2e43-44e2-85ee-b49f09a3cc9c" />
 
 
+Requisitos não funcionais
+"Os requisitos não-funcionais do sistema HealthPoint Clinic foram definidos para garantir a segurança, eficiência e usabilidade da aplicação. No quesito segurança, o software utiliza a criptografia nativa do framework Django para o armazenamento de senhas e implementa um controle de acesso rigoroso baseado em perfis (Médicos, Recepcionistas e Administradores) através de decoradores de sessão e verificação de grupos. Para assegurar a integridade e confiabilidade dos dados, a aplicação faz uso de transações atômicas no banco de dados relacional em nuvem (PostgreSQL integrado via Supabase) e validações lógicas de concorrência, impedindo o choque de horários em agendamentos médicos. Em termos de desempenho, as requisições ao banco foram otimizadas com métodos como o select_related para mitigar gargalos de carregamento. Por fim, a usabilidade é sustentada por uma interface web responsiva e padronizada, permitindo uma navegação fluida, enquanto a capacidade de exportação de prontuários em PDF oferece praticidade e portabilidade documental para o corpo clínico."
+
+
 ---
 
 **3.Gestão de Projeto:**
